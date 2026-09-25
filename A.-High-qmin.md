@@ -159,7 +159,7 @@ intglf for SAT2
 /
 ```
 
-intglf for SAT2
+intglf for SAT1
 
 ```fortran
 &intglf
